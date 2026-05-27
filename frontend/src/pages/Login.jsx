@@ -25,7 +25,7 @@ function Login() {
   return (
     <div className="container mt-3">
 
-      <h2>Login</h2>
+      <h2>Login page</h2>
 
       <form onSubmit={submit}>
         <input name="email" onChange={change} className="form-control mb-2" placeholder="Enter email"/>
