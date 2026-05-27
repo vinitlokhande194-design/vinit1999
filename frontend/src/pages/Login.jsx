@@ -26,6 +26,7 @@ function Login() {
     <div className="container mt-3">
 
       <h2>Login page</h2>
+      <p>Your login credentials are safe  with us...</p>
 
       <form onSubmit={submit}>
         <input name="email" onChange={change} className="form-control mb-2" placeholder="Enter email"/>
