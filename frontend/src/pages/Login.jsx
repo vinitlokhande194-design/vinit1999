@@ -32,7 +32,7 @@ function Login() {
         <input name="email" onChange={change} className="form-control mb-2" placeholder="Enter email"/>
         <input name="password" type="password" onChange={change} className="form-control mb-2" placeholder="Enter password" />
 
-        <button className="btn btn-success">Login</button>
+        <button className="btn btn-success">Login Here</button>
       </form>
 
     </div>
